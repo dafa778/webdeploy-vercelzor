@@ -141,6 +141,120 @@
         alert("Masukkan nama domain terlebih dahulu!");
         return;
       }
+      const domain = `https://${domainInput}.app.netlify.com/`;
+      document.getElementById('domainResult').innerHTML =
+        `✅ Domain kamu: <a href="${domain}" target="_blank" style="color:#00e676">${domain}</a>`;
+    }
+  </script>
+</body>
+</html>
+
+    input[type="file"] {
+      margin-top: 10px;
+      color: white;
+    }
+
+    input[type="text"] {
+      margin-top: 15px;
+      padding: 10px;
+      width: 80%;
+      border: none;
+      border-radius: 10px;
+      text-align: center;
+      outline: none;
+    }
+
+    button {
+      background-color: #00c853;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 20px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #009624;
+      transform: scale(1.05);
+    }
+
+    .filename {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #eee;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      text-align: center;
+      font-size: 13px;
+      color: #ccc;
+    }
+
+    .contact {
+      margin-top: 20px;
+      font-size: 14px;
+      background: rgba(255,255,255,0.1);
+      padding: 10px;
+      border-radius: 10px;
+    }
+
+    .contact a {
+      color: #00e676;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🚀 Upload Dokumen ke Vercel</h2>
+    <p>Pilih dokumen kamu (PDF, DOCX, TXT):</p>
+
+    <input type="file" id="fileInput" accept=".pdf,.docx,.txt" />
+    <div class="filename" id="filename"></div>
+
+    <input type="text" id="domainInput" placeholder="Ketik nama domain (tanpa .vercel.app)" />
+    <button onclick="generateDomain()">🌐 Buat Domain</button>
+
+    <div id="domainResult" style="margin-top:10px;"></div>
+
+    <div class="contact">
+      <p><strong>📞 Contact Developer:</strong></p>
+      <p>
+        <a href="mailto:dafajasteb418@.com">Email</a> | 
+        <a href="https://wa.me/6283107644948" target="_blank">WhatsApp</a> | 
+        <a href="https://t.me/developer_username" target="_blank">Telegram</a>
+      </p>
+    </div>
+  </div>
+
+  <footer>© 2025 | Developed by <strong>RazorOffcial</strong></footer>
+
+  <script>
+    const fileInput = document.getElementById('fileInput');
+    const fileName = document.getElementById('filename');
+
+    fileInput.addEventListener('change', function() {
+      const file = fileInput.files[0];
+      fileName.textContent = file ? "File terpilih: " + file.name : "";
+    });
+
+    function generateDomain() {
+      const domainInput = document.getElementById('domainInput').value.trim();
+      if (!domainInput) {
+        alert("Masukkan nama domain terlebih dahulu!");
+        return;
+      }
       const domain = `https://${domainInput}.vercel.app`;
       document.getElementById('domainResult').innerHTML =
         `✅ Domain kamu: <a href="${domain}" target="_blank" style="color:#00e676">${domain}</a>`;
