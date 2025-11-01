@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RAZOROFFCIAL VERCEL</title>
+  <title>Upload Dokumen anda</title>
   <style>
     body {
       font-family: 'Poppins', sans-serif;
@@ -16,10 +16,10 @@
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
-      backdrop-filter: brightness(0.7);
       display: flex;
       justify-content: center;
       align-items: center;
+      backdrop-filter: brightness(0.7);
     }
 
     .container {
@@ -35,11 +35,7 @@
       margin-bottom: 10px;
     }
 
-    input[type="file"] {
-      margin-top: 10px;
-      color: white;
-    }
-
+    input[type="file"],
     input[type="text"] {
       margin-top: 15px;
       padding: 10px;
@@ -73,15 +69,6 @@
       color: #eee;
     }
 
-    footer {
-      position: absolute;
-      bottom: 10px;
-      width: 100%;
-      text-align: center;
-      font-size: 13px;
-      color: #ccc;
-    }
-
     .contact {
       margin-top: 20px;
       font-size: 14px;
@@ -99,32 +86,37 @@
     .contact a:hover {
       text-decoration: underline;
     }
+
+    footer {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #ccc;
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <h2>🚀 Upload Dokumen ke Vercel</h2>
+    <h2>🚀 Upload Dokumen ke Web</h2>
     <p>Pilih dokumen kamu (PDF, DOCX, TXT):</p>
 
     <input type="file" id="fileInput" accept=".pdf,.docx,.txt" />
     <div class="filename" id="filename"></div>
 
-    <input type="text" id="domainInput" placeholder="Ketik nama domain (tanpa .vercel.app)" />
+    <input type="text" id="domainInput" placeholder="Ketik nama domain (tanpa .netlify.app)" />
     <button onclick="generateDomain()">🌐 Buat Domain</button>
-
     <div id="domainResult" style="margin-top:10px;"></div>
 
     <div class="contact">
       <p><strong>📞 Contact Developer:</strong></p>
       <p>
-        <a href="mailto:dafajasteb418@.com">Email</a> | 
+        <a href="mailto:dafajasteb418.com">Email</a> | 
         <a href="https://wa.me/6283107644948" target="_blank">WhatsApp</a> | 
         <a href="https://t.me/developer_username" target="_blank">Telegram</a>
       </p>
     </div>
-  </div>
 
-  <footer>© 2025 | Developed by <strong>RazorOffcial</strong></footer>
+    <footer>© 2025 | Developed by <strong>RazorOffcail</strong></footer>
+  </div>
 
   <script>
     const fileInput = document.getElementById('fileInput');
@@ -141,7 +133,7 @@
         alert("Masukkan nama domain terlebih dahulu!");
         return;
       }
-      const domain = `https://${domainInput}app.netlify.com/`;
+      const domain = `https://${domainInput}.netlify.app`;
       document.getElementById('domainResult').innerHTML =
         `✅ Domain kamu: <a href="${domain}" target="_blank" style="color:#00e676">${domain}</a>`;
     }
